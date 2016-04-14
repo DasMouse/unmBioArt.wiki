@@ -1,3 +1,5 @@
+This will be my first time growing slime mold and using it for art. However I still need to know how to care for the mold and thankfully there are a lot of open sources. Here is what I found on growing slime mold as well as a PDF on [_Techniques for Studying Bacteria and Fungi_](https://www.fishersci.com/content/dam/fishersci/en_US/documents/programs/education/brochures-and-catalogs/brochures/carolina-biological-techniques-studying-bacteria-fungi-brochure.pdf)
+
 ![](http://discovermagazine.com/~/media/import/images/2/a/8/slimemold.jpg)
 
 **Growing the Plasmodial Slime Mold**
