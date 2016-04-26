@@ -1,0 +1,5 @@
+So after completing my design and fabricating my petri dish it was time to clean and transfer my slime mold. The idea was to pour malt agar into a laser cut tray with the words Nizhóní cut into it. Then seal it up in a dark place at room temperature and let the slime mold do its thing. Now, without a gas chamber I wasn't able to get my petri dish %100 sterile but slime mold is pretty resistant and I was ok with a clean petri dish. To clean I rinsed it with distilled water. Followed by a 30 min chlorine solution soak and then another distilled water rinse.
+
+![](https://scontent-sjc2-1.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/13015599_1202256503127161_6719334764740011658_n.jpg?oh=6bc270104c9862362caf3378f3cd5bee&oe=57B2205A)
+
+![](https://scontent-sjc2-1.xx.fbcdn.net/v/t1.0-9/13102825_1202256496460495_2883696624741777400_n.jpg?oh=bda70c470a4e51b33df24ee358e04dd2&oe=57A1A148)
