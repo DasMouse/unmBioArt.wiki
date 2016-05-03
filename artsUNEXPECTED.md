@@ -5,4 +5,7 @@ After a long semester of BioHacking we are at the end of our semester. This was 
 
 **arts UNEXPECTED**
 
-ArtsUnexpected is an all day and evening arts extravaganza at various locations on the UNM campus, surrounding community and in downtown Albuquerque. It's a day full of surprises, from flash dances to unpredicted weather conditions. This year Bio Art and Designed opened up its lab to showcase our final project. 
+ArtsUnexpected is an all day and evening arts extravaganza at various locations on the UNM campus, surrounding community and in downtown Albuquerque. It's a day full of surprises, from flash dances to unpredicted weather conditions. This year Bio Art and Designed opened up its lab to showcase our final project.
+
+![](https://scontent-lax3-1.xx.fbcdn.net/v/t1.0-9/13095944_1207022549317223_1233857416493951810_n.jpg?oh=dd3b739a73426701abbbf8d3869f4a0b&oe=57A5F53F)
+
