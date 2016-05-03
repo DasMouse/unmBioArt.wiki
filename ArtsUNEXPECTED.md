@@ -24,3 +24,5 @@ Using slime mold I wanted to grow the mold into text and watch as the mold start
 ![](https://scontent-lax3-1.xx.fbcdn.net/v/t1.0-9/13087686_1207022665983878_2124380097049165466_n.jpg?oh=cf61caf672e02fa38e83caa5aa7af509&oe=57B88DB0)
 
 ![](https://scontent-lax3-1.xx.fbcdn.net/v/t1.0-9/13173904_1207022695983875_3403489391693455721_n.jpg?oh=a9a7c33d980eeaead3b56e71e996203e&oe=57AE5C0C)
+
+Things I would do differently for the future is start early. This project was very time consuming and time sensitive. Ordering the slime mold too early or too late changes your schedule to work around the delivery. The petri dish is laser cut which had to be designed and given time for the glue to dry. Time was an issue that lead to some mistakes during my work. I would also place a cup of water next to my mold to help it grow and keep it from drying out. The last thing I would change is slowing down my work flow in the lab. I was in a rush to get the mold transferred which lead to the contamination. 
